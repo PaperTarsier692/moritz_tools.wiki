@@ -37,6 +37,9 @@ Beinhaltet deine WebHook URL und den Namen für den WebHook.
 ### mt.py
 moritz_tools.py beinhaltet einige spezifische Funktionen von moritz_tools
 
+### .gitignore
+Beinhaltet eine Liste an Dateien die von Updates usw. ignoriert werden.
+
 ### autorun.bat
 Diese Datei wird mit jeder Anmeldung ausgeführt und macht die Updates.
 
@@ -51,3 +54,14 @@ Eine Liste mit allen Abhängigkeiten
 
 ### ttt.txt
 Die Tic Tac Toe "GUI"
+
+## Interne Ordner
+
+### .venv
+Beinhaltet alle heruntergeladene Bibliotheken und die Python exe.
+
+### __pycache__
+Beinhaltet die gecachte Version von mt.py und allen anderen selbstgeschriebene Bibliotheken.
+
+### .vscode
+Beinhaltet settings.json für die Visual Studio Code Einstellungen im Projekt.
