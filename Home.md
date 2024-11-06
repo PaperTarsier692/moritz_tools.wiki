@@ -40,6 +40,9 @@ moritz_tools.py beinhaltet einige spezifische Funktionen von moritz_tools
 ### .gitignore
 Beinhaltet eine Liste an Dateien die von Updates usw. ignoriert werden.
 
+### .test_env
+Kann selbst erstellt werden (kein Inhalt) um z. B. kennzuzeichen, dass man nicht auf einem Schul PC ist.
+
 ### autorun.bat
 Diese Datei wird mit jeder Anmeldung ausgeführt und macht die Updates.
 
