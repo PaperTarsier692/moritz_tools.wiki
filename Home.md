@@ -21,6 +21,9 @@ Ein einfaches Tool um Nachrichten, Dateien und Ordner über Discord zu versenden
 ### ttt.py
 Extrem simples Tic Tac Toe mit kommender Multiplayer Funktionalität.
 
+### pinger.pyw
+Ein Hintergrund Programm welches dir erlaubt andere Leute die es auch laufen haben zu pingen.
+
 ## Andere Dateien
 
 ### generate_sth_sc.py
