@@ -26,8 +26,8 @@ Ein Hintergrund Programm welches dir erlaubt andere Leute die es auch laufen hab
 
 ## Andere Dateien
 
-### settings.json
-Beinhaltet deine WebHook URL und den Namen für den WebHook.
+### config.json
+Beinhaltet Einstellungen für die Programme
 
 ## Interne Dateien
 
