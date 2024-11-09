@@ -35,6 +35,9 @@ Ein simples Python Programm mit GUI mit dem man die config.json Datei leichter b
 ### config.json
 Beinhaltet Einstellungen für die Programme
 
+### !help.bat
+Öffnet diese Seite
+
 ## Interne Dateien
 
 ### mt.py
