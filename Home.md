@@ -16,7 +16,7 @@ Jedes mal wenn du dich anmeldest wird kurz eine CMD erscheinen, welche Updates h
 Ein einfacher Chat mit simpler GUI. Benutzt eine verschlüsselte JSON Datei am Schüler Laufwerk. Unterstützt Farben (z. B. //red//), Commands (z. B. /reset), Pings (z. B. @person was geht ab) und mehr! Evtl. gibt es eine andere Version vom Chat die in der Entwicklung ist und mehr Features hat, diese wird regelmäßig in die Hauptversion integriert.
 
 ### send_to_home.py
-Ein einfaches Tool um Nachrichten, Dateien und Ordner über Discord zu versenden. Du musst dafür einen eigenen WebHook erstellen und den Link einfügen. Danach kannst du einfach mit `Shift Rechtsklick > Pfad kopieren > Rechtsklick in CMD` Dateien/Ordner versenden.
+Ein einfaches Tool um Nachrichten, Dateien und Ordner über Discord zu versenden. Du musst dafür einen eigenen WebHook erstellen und den Link einfügen. Danach kannst du einfach mit `Shift Rechtsklick > Pfad kopieren > Rechtsklick in CMD` Dateien/Ordner versenden. Mit /shortcut_on oder /shortcut_off kann man ein Kontextmenü Shortcut ein-/ausstellen mit den man noch schneller Dateien und Ornder versenden kann.
 
 ### ttt.py
 Extrem simples Tic Tac Toe mit kommender Multiplayer Funktionalität.
@@ -25,12 +25,6 @@ Extrem simples Tic Tac Toe mit kommender Multiplayer Funktionalität.
 Ein Hintergrund Programm welches dir erlaubt andere Leute die es auch laufen haben zu pingen.
 
 ## Andere Dateien
-
-### generate_sth_sc.py
-Generate Send To Home Shortcut muss man einmal ausführen um Send To Home dem Kontextmenü hinzuzufügen (Rechtsklick auf Dateien).
-
-### remove_sth_sc.py
-Entfernt den Send To Home Shortcut im Kontextmenü.
 
 ### settings.json
 Beinhaltet deine WebHook URL und den Namen für den WebHook.
