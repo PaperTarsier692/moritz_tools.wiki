@@ -21,7 +21,7 @@ Ein einfacher Chat mit simpler GUI. Benutzt eine verschlüsselte JSON Datei am S
 Ein einfaches Tool um Nachrichten, Dateien und Ordner über Discord zu versenden. Du musst dafür einen eigenen WebHook erstellen und den Link einfügen. Danach kannst du einfach mit `Shift Rechtsklick > Pfad kopieren > Rechtsklick in CMD` Dateien/Ordner versenden. Mit /shortcut_on oder /shortcut_off kann man ein Kontextmenü Shortcut ein-/ausstellen mit den man noch schneller Dateien und Ornder versenden kann.
 
 ### ttt.py
-Ein Multiplayer (kommt noch) Tic Tac Toe / 4 Gewinnt Spiel mit vielen einstellbaren Werten.
+Ein Multiplayer Tic Tac Toe / 4 Gewinnt Spiel mit vielen einstellbaren Werten.
 
 ### pinger.pyw
 Ein Hintergrund Programm welches dir erlaubt andere Leute die es auch laufen haben zu pingen.
